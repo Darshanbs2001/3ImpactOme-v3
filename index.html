@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>3Impactome - India’s Silent Revolution</title>
+  <meta name="description"
+    content="3Impactome fights Neglected Tropical Diseases in India through innovation, outreach, and transparent giving. Donate to make a difference." />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Open+Sans:wght@400;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    crossorigin="anonymous" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header class="header">
+    <nav class="navbar container">
+      <div class="logo">
+        <span style="color:#FF9933;">3</span><span style="color:#FFFFFF;">Impact</span><span
+          style="color:#006644;">ome</span>
+      </div>
+
+
+      <button class="menu-toggle" aria-label="Toggle menu"><i class="fas fa-bars"></i></button>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#innovation">Innovation</a></li>
+        <li><a href="#about-us">About</a></li>
+        <li><a href="#impact">Impact</a></li>
+        <li><a href="#donate" class="btn-highlight"><i class="fas fa-heart"></i> Donate</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919876543210" class="floating-btn whatsapp" target="_blank" title="Chat with Us">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+  <!-- Floating Back-to-Top -->
+  <button id="backToTop" title="Back to top" class="floating-btn top-btn"><i class="fas fa-arrow-up"></i></button>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="hero-section container">
+      <div class="hero-content">
+        <h1>India’s Silent Revolution</h1>
+        <h2>Beating Neglected Tropical Disease (NTD)</h2>
+        <p>India unites communities, experts, and youth to fight NTDs for a healthier, stigma-free nation.</p>
+        <a href="#donate" class="hero-cta"><i class="fas fa-donate"></i> Support Our Mission</a>
+      </div>
+      <img src="https://th.bing.com/th/id/OIP.E1PA-uHnQ4Jw6WN8Mq-OQAHaE7?w=233&h=180&c=7&r=0&o=5&dpr=1.5&pid=1.7"
+        alt="Community health hero" class="donate-hero-img"
+        style="max-width:420px;width:100%;border-radius:16px;box-shadow:0 6px 24px #0002;margin:1.5rem auto;display:block;">
+    </section>
+
+    <section id="ntd-info" class="ntd-section">
+      <h2>Learn About NTDs</h2>
+      <div class="ntd-grid">
+        <!-- Card 1 -->
+        <div class="ntd-card">
+          <i class="fa-solid fa-dna"></i>
+          <h3>🧬 What Are NTDs?</h3>
+          <p>NTDs are 20+ infectious diseases causing chronic illness and stigma.</p>
+          <button class="btn-secondary" onclick="openModal('modal1')">Read More</button>
+        </div>
+        <!-- Card 2 -->
+        <div class="ntd-card">
+          <i class="fa-solid fa-chart-line"></i>
+          <h3>📊 India’s Burden & Breakthroughs</h3>
+          <p>India bears the world's largest burden of NTDs, but is achieving major progress.</p>
+          <button class="btn-secondary" onclick="openModal('modal2')">Read More</button>
+        </div>
+        <!-- Card 3 -->
+        <div class="ntd-card">
+          <i class="fa-solid fa-syringe"></i>
+          <h3>💉 Why Vaccine Innovation Matters</h3>
+          <p>India leads the world in vaccine R&D and global supply.</p>
+          <button class="btn-secondary" onclick="openModal('modal3')">Read More</button>
+        </div>
+        <!-- Card 4 -->
+        <div class="ntd-card">
+          <i class="fa-solid fa-earth-asia"></i>
+          <h3>🌍 The Impact</h3>
+          <p>Eliminating NTDs could save $342 billion by 2030.</p>
+          <button class="btn-secondary" onclick="openModal('modal4')">Read More</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODALS -->
+    <div id="modal1" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal1')">&times;</span>
+        <h2>🧬 What Are NTDs?</h2>
+        <p>NTDs are a group of 20+ infectious diseases like leprosy, lymphatic filariasis (LF), kala-azar, and rabies.
+          They thrive in poverty, cause chronic illness, disability, and social stigma—and they’ve long been ignored.
+        </p>
+      </div>
+    </div>
+    <div id="modal2" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal2')">&times;</span>
+        <h2>📊 India’s Burden & Breakthroughs</h2>
+        <ul>
+          <li>India bears the world’s largest burden of at least 11 major NTDs.</li>
+          <li>In 2022, 40.56% of Indians—over 550 million people—needed NTD interventions.</li>
+          <li>India has eliminated trachoma, guinea worm, and yaws, and reduced kala-azar cases by 95%.</li>
+          <li>Over 138 districts have interrupted LF transmission through MDA.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="modal3" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal3')">&times;</span>
+        <h2>💉 Why Vaccine Innovation Matters</h2>
+        <ul>
+          <li>India manufactures 60% of the world’s vaccines.</li>
+          <li>Supplied 242 million doses to 101 countries under Vaccine Maitri.</li>
+          <li>Leads in R&D for next-gen vaccines, backed by ₹21,940 crore scheme.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="modal4" class="modal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal('modal4')">&times;</span>
+        <h2>🌍 The Impact</h2>
+        <ul>
+          <li>Every ₹1 spent on NTD prevention yields ₹25 in economic return.</li>
+          <li>Eliminating NTDs by 2030 could save $342 billion globally in healthcare and productivity losses.</li>
+          <li>It’s not just about health—it’s about dignity, equity, and economic freedom.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- INNOVATION -->
+    <section id="innovation" class="section container">
+      <h2><i class="fas fa-flask-vial"></i> Innovation</h2>
+      <p><strong>We target:</strong> Leprosy, LF, Kala-azar, Rabies, Dengue—and more NTDs affecting millions across
+        India.</p>
+      <img src="https://th.bing.com/th/id/OIP.kcFmVvp4GDbzrND4aHCwegHaFj?w=205&h=180&c=7&r=0&o=5&dpr=1.5&pid=1.7"
+        alt="Lab innovation example"
+        style="width:100%;max-width:360px;border-radius:12px;float:right;box-shadow:0 6px 16px #0002;margin:1rem;">
+      <div class="ntd-tags">
+        <span class="tag"><i class="fas fa-mosquito"></i> LF</span>
+        <span class="tag"><i class="fas fa-virus"></i> Kala-azar</span>
+        <span class="tag"><i class="fas fa-hand-holding-medical"></i> Leprosy</span>
+        <span class="tag"><i class="fas fa-bug"></i> Dengue</span>
+        <span class="tag"><i class="fas fa-dog"></i> Rabies</span>
+      </div>
+      <details>
+        <summary>View All NTDs</summary>
+        <ul class="ntd-list">
+          <li><b>Lymphatic Filariasis:</b> Great MDA progress.</li>
+          <li><b>Kala-azar:</b> Nearly eliminated now.</li>
+          <li><b>Leprosy:</b> 50% of new world cases in India.</li>
+          <li><b>Dengue:</b> Rising in cities, needs awareness.</li>
+          <li><b>Rabies:</b> 36% of global deaths are Indian cases.</li>
+        </ul>
+        <small>See <b>About</b> for our wider research topics.</small>
+      </details>
+      <div style="clear:both;"></div>
+    </section>
+
+    <!-- ABOUT US -->
+    <section id="about-us" class="section container">
+      <h2><i class="fas fa-user-tie"></i> About Us</h2>
+      <div class="about-content">
+        <img src="https://th.bing.com/th/id/OIP.8t900YEoNXMtDxomjX--aQHaEp?w=253&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3"
+          alt="Dr. Aditya Pattani" class="founder-img" />
+        <div>
+          <h3>Dr. Aditya Pattani</h3>
+          <p>Mumbai-based scientist & entrepreneur, delivering impact via next-gen vaccines and digital outreach for
+            NTDs. 20+ global publications, R&amp;D awards, and field leadership.</p>
+          <p><b>Contact:</b> <a href="mailto:contact@3impactome.org">contact@3impactome.org</a></p>
+        </div>
+      </div>
+      <blockquote>
+        "NTDs thrive in poverty and silence. We champion technology, community, and research to end this cycle."
+      </blockquote>
+    </section>
+
+    <!-- IMPACT -->
+    <section id="impact" class="section container">
+      <h2><i class="fas fa-hand-holding-heart"></i> Impact</h2>
+      <img src="https://th.bing.com/th/id/OIP.hMHtq9XtiqscKeiJ0pvLcgHaC-?w=322&h=140&c=7&r=0&o=5&dpr=1.5&pid=1.7"
+        alt="Community meeting in India"
+        style="width:100%;max-width:340px;border-radius:12px;margin:1rem auto;display:block;box-shadow:0 4px 12px #0002;">
+      <div class="impact-cards">
+        <div class="impact-card">
+          <i class="fas fa-syringe"></i>
+          <h4>Vaccine R&D</h4>
+          <p>India develops next-gen vaccines—prevents diseases globally.</p>
+        </div>
+        <div class="impact-card">
+          <i class="fas fa-bullhorn"></i>
+          <h4>Public Awareness</h4>
+          <p>Workshops in cities and villages fight NTD stigma.</p>
+        </div>
+        <div class="impact-card">
+          <i class="fas fa-users"></i>
+          <h4>Community Champions</h4>
+          <p>Volunteers empower neighbors with health info & medicines.</p>
+        </div>
+        <div class="impact-card">
+          <i class="fas fa-chart-line"></i>
+          <h4>Economic Impact</h4>
+          <p>Invest ₹1 in NTDs, save ₹25 for India’s families.</p>
+        </div>
+      </div>
+      <div class="counters" style="display:flex;gap:2rem;justify-content:center;margin:2rem 0;">
+        <div>
+          <span id="counter-people" class="counter" data-target="550000000">0</span>
+          <div>People Helped</div>
+        </div>
+        <div>
+          <span id="counter-districts" class="counter" data-target="138">0</span>
+          <div>Districts Reached</div>
+        </div>
+      </div>
+      <div class="news-section">
+        <h4>Recent News</h4>
+        <ul>
+          <li><a href="#" target="_blank">Global NTD Report 2024</a></li>
+          <li><a href="#" target="_blank">India's Vaccine Supply Reaches New High</a></li>
+          <li><a href="#" target="_blank">Local Innovator Receives NTD Champion Award</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- DONATE -->
+    <section id="donate" class="section donate-section container">
+      <h2><i class="fas fa-donate"></i> Invest in Change</h2>
+      <p>A small donation funds medicine and awareness for those in need.</p>
+      <div class="upi-qr">
+        <img src="C:\Users\vitth\Downloads\qr code.jpg" alt="UPI QR Code for 3Impactome Donation" width="150" />
+        <p>Scan with any UPI app to donate</p>
+      </div>
+      <a href="upi://pay?pa=pujamyageri@ybl&pn=3Impactome" class="upi-link">
+        <i class="fas fa-mobile-alt"></i> Tap here to donate with your UPI app
+      </a>
+
+    </section>
+  </main>
+  <!-- 
+<footer class="footer">
+  <p>© 2025 3Impactome | United for India’s health</p>
+  <div class="social-icons">
+    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+  </div>
+</footer> -->
+
+  <footer>
+    <div class="footer">
+      <div class="left">
+        <div class="col-md-5">
+          <h3>Registered office:</h3>
+          <p class="address">Plot No. 20A, KIADB Industrial Area,
+            Veerapura, Doddaballapur,
+            Bangalore - 561203, Karnataka, India
+            <br>
+            <span>Email: </span><a href="mailto:contact@3impactome.org" class="text-muted">contact@3impactome.org</a>
+            <br>
+            <strong>&copy; by 3ImpactOme 2025</strong>
+          </p>
+        </div>
+      </div>
+      <div class="right">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#innovation">Innovation</a></li>
+          <li><a href="#about-us">About</a></li>
+          <li><a href="#impact">Impact</a></li>
+          <li class="donate"><a href="#donate" class="btn-highlight"><i class="fas fa-heart"></i> Donate</a></li>
+        </ul>
+
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+  <script>
+    // Mobile menu toggle
+    document.querySelector('.menu-toggle').onclick = function () {
+      document.querySelector('.nav-links').classList.toggle('show');
+    };
+    // Back-to-top
+    const topButton = document.getElementById('backToTop');
+    window.onscroll = function () {
+      topButton.style.display = window.scrollY > 300 ? "block" : "none";
+    };
+    topButton.onclick = function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+    // Animated Impact Counter
+    function animateCounter(id, target) {
+      let n = 0, el = document.getElementById(id);
+      let step = Math.max(1, Math.floor(target / 110));
+      let run = setInterval(() => {
+        n += step;
+        if (n >= target) { n = target; clearInterval(run); }
+        el.textContent = n.toLocaleString();
+      }, 20);
+    }
+    window.addEventListener('DOMContentLoaded', () => {
+      let triggered = false;
+      window.addEventListener('scroll', () => {
+        const counters = document.querySelector('.counters');
+        if (!triggered && counters && counters.getBoundingClientRect().top < window.innerHeight - 100) {
+          triggered = true;
+          animateCounter('counter-people', 550000000);
+          animateCounter('counter-districts', 138);
+        }
+      });
+    });
+  </script>
+</body>
+
+</html>
